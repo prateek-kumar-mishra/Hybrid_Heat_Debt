@@ -1,0 +1,4 @@
+key,value,tag
+tariff_inr_per_kwh,8.5,[E]
+discount_rate,0.10,[X]
+analysis_years,5,[X]

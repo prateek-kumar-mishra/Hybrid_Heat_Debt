@@ -1,0 +1,3 @@
+zone_id,zone_name,room_type,floor_area_m2,setpoint_c,tag
+Z1,Lecture Hall A,general,420,24.0,[M]
+Z2,Server / Lab Room,technical,90,20.0,[M]
